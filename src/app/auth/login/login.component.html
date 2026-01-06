@@ -1,0 +1,61 @@
+<div class="login-wrapper">
+    
+    <div class="logo">
+      <img src="assets/new2.png" alt="logo" />
+    </div>
+  <div class="login-card">
+
+   
+
+   
+    <h2>WELCOME BACK</h2>
+    <p class="subtitle">Please login to your account</p>
+
+   
+    <form [formGroup]="loginForm" (ngSubmit)="submit()">
+
+   
+      <div class="form-group">
+        <span class="icon">👤</span>
+        <input
+          type="text"
+          placeholder="USERNAME"
+          formControlName="username"
+        />
+      </div>
+
+     
+      <div class="form-group">
+        <span class="icon">🔒</span>
+        <input
+          type="password"
+          placeholder="PASSWORD"
+          formControlName="password"
+        />
+      </div>
+
+      
+      <div class="options">
+        <label>
+          <input type="checkbox" />
+          Remember Me
+        </label>
+
+        <a href="#">Forgot password?</a>
+      </div>
+
+      <button type="submit" class="login-btn">
+        LOGIN
+      </button>
+<p class="error-msg" *ngIf="errorMsg">
+  {{ errorMsg }}
+</p>
+    </form>
+
+    <p class="signup">
+      Don’t have an account?
+      <span>Sign up.</span>
+    </p>
+
+  </div>
+</div>

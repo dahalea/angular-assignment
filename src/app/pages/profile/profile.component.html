@@ -1,0 +1,24 @@
+
+<div class="profile-container">
+  <div class="profile-card" *ngIf="user">
+
+    <div class="profile-header">
+      <img src="assets/new2.png" alt="Profile Image" class="avatar" />
+      <h2>{{ user.firstName }} {{ user.lastName }}</h2>
+      <p class="username">@{{ user.username }}</p>
+    </div>
+
+    <div class="profile-body">
+      <div class="info-row">
+        <span>Email</span>
+        <strong>{{ user.email }}</strong>
+      </div>
+      
+    </div>
+
+    <div class="profile-footer">
+      <button class="logout-btn" (click)="logout()">Logout</button>
+    </div>
+
+  </div>
+</div>
